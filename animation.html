@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link href="animation.css" rel="stylesheet" type="text/css" />
+    <style>
+      body {
+        background-color: lightblue;
+      }
+      .logo {
+        margin: 2% auto;
+        width: 8.5%;
+        animation: revolve 10s infinite;
+      }
+      .logo img {
+        border-radius: 50%;
+      }
+      @keyframes revolve {
+        0% {
+          transform: rotate(30deg);
+        }
+        25% {
+          transform: rotate(90deg);
+        }
+        50% {
+          transform: rotate(180deg);
+        }
+        75% {
+          transform: rotate(270deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+      .tileContainer {
+        height: 178px;
+        width: 27%;
+        float: left;
+        margin-top: 3%;
+        margin-left: 4%;
+        box-shadow: 10px 20px 10px gray;
+        animation: dance 10s infinite;
+      }
+      .tileComponent1 {
+        height: 100px;
+        width: 58%;
+        float: left;
+      }
+      .tileComponent1 img {
+        height: 180px;
+        width: 100%;
+      }
+      .tileComponent2 {
+        height: 100px;
+        width: 32%;
+        float: left;
+        margin-left: 7%;
+        margin-top: 18%;
+      }
+      .componentHeading {
+        font-size: 20px;
+        color: orange;
+      }
+      .componentSubHeading {
+        font-size: 13px;
+        color: gray;
+      }
+
+      @keyframes dance {
+        0% {
+          transform: rotate(-5deg);
+        }
+        25% {
+          transform: rotate(0deg);
+        }
+        50% {
+          transform: rotate(5deg);
+        }
+        60% {
+          transform: scale(1.1);
+        }
+        75% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(-5deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="logo">
+      <img
+        src="./images/Bharat tec marketing logo.png"
+        alt="bharattecmarketing"
+        height="100"
+        width="100"
+      />
+    </div>
+    <h1 style="margin-left: 4%">Quick Search</h1>
+    <div id="mainContainer">
+      <div class="tileContainer">
+        <div class="tileComponent1">
+          <img src="./images/girl1.jpg" alt="girl1" />
+        </div>
+        <div class="tileComponent2">
+          <div class="componentHeading">Girl1</div>
+          <div class="componentSubHeading">Girl is beautiful</div>
+        </div>
+      </div>
+      <div class="tileContainer">
+        <div class="tileComponent1">
+          <img src="./images/Dubai.jpg" alt="Dubai" />
+        </div>
+        <div class="tileComponent2">
+          <div class="componentHeading">Nightlife</div>
+          <div class="componentSubHeading">Enjoy Your Nightlife</div>
+        </div>
+      </div>
+      <div class="tileContainer">
+        <div class="tileComponent1">
+          <img src="./images/girl2.jpg" alt="girl2" />
+        </div>
+        <div class="tileComponent2">
+          <div class="componentHeading">Girl2</div>
+          <div class="componentSubHeading">Second beautiful Girl</div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
