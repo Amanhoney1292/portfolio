@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    h1{
+      text-align: center;
+      text-decoration: underline;
+    }
+    table{
+      width: 50%;
+      border-collapse: collapse;
+      margin: auto;
+      background-color: lightgray;
+    }
+    table,th,td{
+      border: 1px solid;
+      text-align: center;
+    }
+    th{
+      color: red;
+      height: 40px;
+    }
+    td{
+      color: blue;
+      /* height: 50px; */
+      padding: 10px;
+    }
+    td:hover{
+      background-color: lightcoral;
+    }
+    /* tr:nth-child(even){
+      background-color: azure;
+    } */
+  </style>
+  <body>
+    <h1>Table With Border</h1>
+    <table>
+      <thead>
+        <tr>
+          <th>id</th>
+          <th>Name</th>
+          <th>Course</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>abc</td>
+          <td>java</td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>xyz</td>
+          <td>React</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>pqr</td>
+          <td>javascript</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

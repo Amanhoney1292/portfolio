@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2::first-letter{
+            font-size: 2rem;
+            color: red;
+        }
+        p::first-letter{
+            color: red;
+            font-size: x-large;
+        }
+        p::first-line{
+            color: blue;
+            font-variant: small-caps;
+        }
+        ::selection{
+            color: white;
+            background-color: purple;
+        }
+        h2::before{
+            content: "CSS";
+            margin-right: 6px;
+        }
+        h2::after{
+            content: '' ;
+            display: inline-block;
+            background-image: url(images/Lord\ Ganesha.jpg);
+            background-size: contain;
+            background-repeat: no-repeat;
+            width: 50px;
+            height: 50px;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+        .imp::after{
+            content: '*' ;
+            color: red;
+        }
+        .important::after{
+            content: 'important';
+            color: white;
+            background-color: red;
+            padding: 0.2rem;
+            margin-left: 10px;
+            vertical-align: middle;
+        }
+    </style>
+</head>
+<body>
+    <!-- A CSS pseudo element is used to style specified parts of an element. -->
+    <h2>Pseudo Elements</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis consequatur exercitationem accusantium laborum quaerat itaque sed culpa a dolorum! Tempora reprehenderit placeat suscipit consectetur neque explicabo nam, magnam odio eum?Lorem ipsum dolor, sit amet consectetur adipisicing elit. Debitis quidem molestias incidunt id unde animi repudiandae aliquam excepturi, officia sunt numquam qui eligendi doloremque quam repellendus laudantium, molestiae placeat omnis.</p>
+    <form>
+        <label class="imp">First Name</label>
+        <input type="text">
+    </form>
+    <ul>
+        <li>item-1</li>
+        <li>item-2</li>
+        <li class="important">item-3</li>
+        <li>item-4</li>
+        <li>item-5</li>
+        <li>item-6</li>
+        <li>item-7</li>
+        <li>item-8</li>
+        <li>item-9</li>
+        <li>item-10</li>
+    </ul>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<html>
+    <head>
+        <style>
+            *{
+                margin: 0;
+            }
+            .mainDiv{
+               background-color:khaki; 
+               position: relative;
+               height: 1340px;
+            }
+            .box{
+                border: 2px solid red;
+                width: 120px;
+                height: 120px;
+                display: inline-block; 
+                margin: 2px; 
+            }
+            /* #box3{
+                position: relative;
+                top:34px;
+                left: 75px;
+            }  */
+           /*  #box3{
+                border: 2px solid green;
+                position :absolute;
+                top:20px; 
+                right: 70px;
+                left: 70px;
+                bottom: 20px;
+            }  */
+            /* #box3{
+                position: fixed;
+                right: 0;
+                bottom: 0;
+            } */
+            #box3{
+                position: sticky;
+                top: 2px; 
+            }
+        </style>
+    </head>
+    <body>
+        <div class="mainDiv">
+            <div class="box"></div>
+            <div class="box"></div>
+            <div class="box" id="box3"></div>
+            <div class="box"></div>
+        </div>
+    </body>
+</html>

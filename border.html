@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .div1{
+            height: 200px;
+            width: 23%;
+            background-color: lightseagreen;
+            padding: 5px;
+            float: left;
+            /* border: 1px solid; */
+            margin-left: 1%;
+        }
+        .normal{
+            border: 2px solid red;
+        }
+        .round1{
+            border-radius: 8px;
+        }
+        .round2{
+            border-radius: 16px;
+        }
+        .round3{
+            border-radius: 24px;
+        }
+        .imgDiv{
+            height: 300px;
+            width: 400px;
+        }
+        .imgDiv img{
+            height: 300px;
+            width: 100%;
+            border-radius: 16px;
+        }
+    </style>
+</head>
+<body>
+    <p style="border: 2px dotted red;">A dotted border</p>
+    <p style="border: 2px dashed red;">A dashed border</p>
+    <p style="border: 2px double red;">A dotted border</p>
+    <p style="border: 2px solid red;">A solid border</p>
+    <p style="border: 2px groove red;">A groove border</p>
+    <p style="border: 2px inset red;">A inset border</p>
+    <p style="border: 2px outset red;">A outset border</p>
+    <p style="border: 2px ridge red;">A ridge border</p>
+    <p style="border: none;">No border</p>
+    <p style="border-style: dotted solid dashed double ; border-width: 2px;border-color: blue;">Mixed border</p>
+    <p style="border: hidden;">A Hidden border</p>
+    <br>
+
+    <div class="div1 normal">Normal border</div>
+    <div class="div1 round1">Round border</div>
+    <div class="div1 round2">Rounder border</div>
+    <div class="div1 round3">Roundest border</div>
+    <br>
+
+    <div class="imgDiv">
+        <img src="images/Dubai.jpg">
+    </div>
+</body>
+</html>
